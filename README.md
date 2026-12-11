@@ -66,10 +66,6 @@ You can also ask grid to auto-place items by column. Using the property grid-aut
 <br>
 In this next example I have created a grid with three row tracks of 200 pixels height. I am auto-placing by column and the columns created will be a column width of 300 pixels, then a column width of 100 pixels until there are enough column tracks to hold all of the items.
 
+## Box markup for layout changes
 
-
-
-
-
- 
-
+[`index.html`](index.html) places every `.box` inside a `.boxWrapper`, all within `.boxes`. Keep the wrapper when adding another item so the new box uses the same markup structure. Preview the change with staggered positions and at a narrow width before copying the pattern elsewhere.
