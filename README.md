@@ -1,5 +1,15 @@
 # moveable-boxes
 
+## How the motion is layered
+
+| Element | Responsibility in [main.css](main.css) |
+| --- | --- |
+| `.boxes` | Rotates the whole group once every 16 seconds. |
+| `.boxWrapper` | Combines two timelines for orbital steps and tilts, using a per-item delay. |
+| `.box` | Rotates the individual cube independently. |
+
+The seven existing wrappers get their delay and hue from `nth-child` rules. When adding an eighth wrapper in [index.html](index.html), define its delay and hue too if you want it to join the stagger instead of using defaults.
+
 ![Screen](https://github.com/AndyMagwayer/moveable-boxes/blob/main/gfh1.jpg)
 
 ## Deploy:
