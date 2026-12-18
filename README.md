@@ -66,10 +66,6 @@ You can also ask grid to auto-place items by column. Using the property grid-aut
 <br>
 In this next example I have created a grid with three row tracks of 200 pixels height. I am auto-placing by column and the columns created will be a column width of 300 pixels, then a column width of 100 pixels until there are enough column tracks to hold all of the items.
 
+## Avoid clipping other content when embedding
 
-
-
-
-
- 
-
+The original demo applies `overflow: hidden` to the entire page in [`main.css`](main.css). When embedding it in a page with other sections, scope overflow to a wrapper if you only want to clip the rotating scene; keeping the body rule can suppress scrolling for unrelated content.
