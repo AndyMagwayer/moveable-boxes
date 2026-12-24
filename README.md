@@ -73,3 +73,7 @@ In this next example I have created a grid with three row tracks of 200 pixels h
 
  
 
+
+## Why the cube has layered surface gradients
+
+Each `.box div` in [main.css](main.css) has five `repeating-radial-gradient` layers: one default center and four corner origins. All repeat on a 6px cycle. To simplify the face texture for a low-powered device, compare the gradient layers one at a time and keep the inset shadow and color separate, rather than removing the whole face background.
