@@ -73,3 +73,8 @@ In this next example I have created a grid with three row tracks of 200 pixels h
 
  
 
+
+
+## Preserve the distinct animation repeat periods
+
+In [main.css](main.css), the outer `.boxes` rotation repeats every 16 s; the wrapper's stepped rotation takes 32 s; its tilt and the cube's own rotation each take roughly 10.667 s. The last two complete three cycles during the 32 s period. When adjusting the tempo, scale these timings together if you want to preserve the relationship between tilting and orbital steps.
