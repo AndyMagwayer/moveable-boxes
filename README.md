@@ -66,10 +66,6 @@ You can also ask grid to auto-place items by column. Using the property grid-aut
 <br>
 In this next example I have created a grid with three row tracks of 200 pixels height. I am auto-placing by column and the columns created will be a column width of 300 pixels, then a column width of 100 pixels until there are enough column tracks to hold all of the items.
 
+## Provide a static view for reduced motion
 
-
-
-
-
- 
-
+The CSS demo animates the `.boxes`, `.boxWrapper` and `.box` layers in [main.css](main.css) indefinitely; no reduced-motion media query is present. An embedded portfolio version can pause all three layers under `prefers-reduced-motion: reduce`, then apply a deliberate static arrangement. Test that each of the seven cubes remains visible instead of just pausing the outer rotation.
