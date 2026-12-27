@@ -66,10 +66,6 @@ You can also ask grid to auto-place items by column. Using the property grid-aut
 <br>
 In this next example I have created a grid with three row tracks of 200 pixels height. I am auto-placing by column and the columns created will be a column width of 300 pixels, then a column width of 100 pixels until there are enough column tracks to hold all of the items.
 
+## Preserve separate transform properties on older browsers
 
-
-
-
-
- 
-
+The group and step animations in [main.css](main.css) use the individual `rotate` property, while the wrapper tilt uses `transform: rotateX(...) translateY(...)`. When adapting for browsers that lack individual transforms, compose the rotations on separate elements or in a single coordinated transform animation. Replacing both properties with competing `transform` keyframes on the same wrapper can overwrite the stepped rotation rather than preserve the two motions.
