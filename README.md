@@ -66,10 +66,6 @@ You can also ask grid to auto-place items by column. Using the property grid-aut
 <br>
 In this next example I have created a grid with three row tracks of 200 pixels height. I am auto-placing by column and the columns created will be a column width of 300 pixels, then a column width of 100 pixels until there are enough column tracks to hold all of the items.
 
+## Keep the scene reset scoped to its own markup
 
-
-
-
-
- 
-
+[main.css](main.css) applies `padding: 0`, `margin: 0 auto` and `box-sizing: border-box` to every element and pseudo-element. When embedding the cube study inside a portfolio, scope the reset to the scene instead of changing spacing on unrelated headings and controls. Check both the centered scene and an adjacent ordinary text block before integration.
